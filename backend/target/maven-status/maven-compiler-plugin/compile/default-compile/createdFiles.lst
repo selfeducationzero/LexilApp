@@ -1,0 +1,13 @@
+com\example\lexilappbackend\repository\WordRepository.class
+com\example\lexilappbackend\service\WordService.class
+com\example\lexilappbackend\controller\LevelController$CreateLevelRequest.class
+com\example\lexilappbackend\controller\WordController.class
+com\example\lexilappbackend\repository\LevelRepository.class
+com\example\lexilappbackend\controller\LevelController$UpdateLevelRequest.class
+com\example\lexilappbackend\controller\LevelController.class
+com\example\lexilappbackend\controller\WordController$CreateWordRequest.class
+com\example\lexilappbackend\entity\Level.class
+com\example\lexilappbackend\entity\Word.class
+com\example\lexilappbackend\service\LevelService.class
+com\example\lexilappbackend\controller\WordController$UpdateWordRequest.class
+com\example\lexilappbackend\LexilAppBackendApplication.class
