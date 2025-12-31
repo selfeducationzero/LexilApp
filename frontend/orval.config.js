@@ -1,6 +1,6 @@
 module.exports = {
     'ai-graph-chat':{
-        input:"../docs/modules/api/attachments/openapi.yaml",
+        input:"openapi.yaml",
         output:{
             client:"react-query",
             mock:true,
